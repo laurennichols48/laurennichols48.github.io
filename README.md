@@ -1,6 +1,6 @@
 # Lauren Nichols
 
-Personal website for laurennichols.me. Static HTML and CSS, with no build dependencies.
+My personal website at laurennichols.me. I built it with static HTML, CSS, and JavaScript, with no build dependencies.
 
 ## Files
 
@@ -17,7 +17,7 @@ git push origin main
 git subtree push --prefix dist origin gh-pages
 ```
 
-The domain is managed at Squarespace. Its DNS must point to GitHub Pages. Social profiles marked as forthcoming are intentionally not links.
+I manage the domain through Squarespace. Its DNS must point to GitHub Pages. I have left forthcoming social profiles unlinked until I add their URLs.
 
 ## Search visibility
 
